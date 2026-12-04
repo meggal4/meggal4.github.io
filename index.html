@@ -1,0 +1,1077 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花一品全国_古代科举探花榜_全国才艺探花档案</title>
+<meta name="description" content="探花一品全国是古代科举与文化才艺探花档案库，收录殿试一甲探花名录、各省才艺擂台、历代探花诗文与人物评传，适合历史爱好者与科举文化研究者查阅比对。">
+<meta name="keywords" content="殿试一甲第三名,科举文化档案,才艺擂台榜,探花诗文选,历史人物评传">
+<style>
+:root{
+  --ink:#1c1a17;
+  --ink-2:#3b362f;
+  --ink-3:#6b6357;
+  --paper:#f6f1e7;
+  --paper-2:#fbf8f1;
+  --panel:#ffffff;
+  --line:#e2d9c8;
+  --line-2:#d2c6ae;
+  --brand:#8c2f1e;
+  --brand-2:#b8452c;
+  --gold:#a87b2a;
+  --gold-2:#c9a14a;
+  --jade:#2f6b5a;
+  --shadow:0 1px 2px rgba(28,26,23,.06),0 8px 24px rgba(28,26,23,.07);
+  --radius:10px;
+  --radius-s:6px;
+  --announce-h:38px;
+  --header-h:64px;
+  --maxw:1360px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--announce-h) + var(--header-h) + 12px)}
+body{
+  margin:0;
+  font-family:"Songti SC","Noto Serif SC",Georgia,"Times New Roman",serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:15.5px;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 .8em}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul,ol{margin:0 0 .8em;padding-left:1.3em}
+li{margin-bottom:.35em}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+
+/* 公告条 */
+.announce{
+  position:sticky;top:0;z-index:60;
+  height:var(--announce-h);
+  background:linear-gradient(90deg,#6f2317,#8c2f1e 45%,#a87b2a);
+  color:#f7ecd8;
+  font-size:13px;
+  display:flex;align-items:center;
+  overflow:hidden;
+}
+.announce .wrap{max-width:var(--maxw);margin:0 auto;padding:0 18px;width:100%;display:flex;align-items:center;gap:12px}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:#f2d48a;flex:0 0 auto;box-shadow:0 0 0 3px rgba(242,212,138,.25)}
+.announce b{color:#fbe6b4;font-weight:700}
+.announce .more{margin-left:auto;color:#f7ecd8;border-bottom:1px dotted rgba(247,236,216,.6);white-space:nowrap}
+
+/* 页头 */
+.site-header{
+  position:sticky;top:var(--announce-h);z-index:55;
+  height:var(--header-h);
+  background:rgba(251,248,241,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.site-header .wrap{max-width:var(--maxw);margin:0 auto;padding:0 18px;height:100%;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand svg{width:34px;height:34px}
+.brand-name{font-size:19px;font-weight:700;letter-spacing:.04em;color:var(--ink);white-space:nowrap}
+.brand-name span{color:var(--brand)}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;flex:1 1 auto}
+.main-nav a{
+  color:var(--ink-2);font-size:14px;padding:6px 10px;border-radius:var(--radius-s);
+  white-space:nowrap;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#f0e7d6;color:var(--brand);text-decoration:none}
+.header-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{display:flex;align-items:center;gap:6px;border:1px solid var(--line-2);background:#fff;border-radius:20px;padding:3px 4px 3px 12px}
+.search-box input{
+  border:0;outline:none;background:transparent;font-size:13px;width:130px;color:var(--ink);
+  font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:16px;padding:4px 12px;font-size:12.5px;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+.btn-ghost{
+  border:1px solid var(--line-2);background:#fff;color:var(--ink-2);
+  padding:6px 14px;border-radius:20px;font-size:13px;cursor:pointer;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.menu-toggle{display:none}
+
+/* 容器 */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 18px}
+.layout{
+  display:grid;
+  grid-template-columns:210px minmax(0,1fr) 280px;
+  gap:26px;
+  padding:26px 0 10px;
+  align-items:start;
+}
+
+/* 首屏 */
+.hero{
+  grid-column:1/-1;
+  background:linear-gradient(135deg,#2a1f16 0%,#4a2a1c 45%,#7a3a24 100%);
+  color:#f7ecd8;
+  border-radius:14px;
+  overflow:hidden;
+  position:relative;
+  box-shadow:var(--shadow);
+}
+.hero-inner{
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:20px;padding:34px 34px 30px;position:relative;z-index:2;
+}
+.hero h1{
+  font-size:clamp(28px,3.6vw,42px);
+  letter-spacing:.06em;
+  color:#fbe6b4;
+  margin-bottom:12px;
+  text-shadow:0 2px 12px rgba(0,0,0,.35);
+}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;letter-spacing:.18em;color:#e9c88a;
+  border:1px solid rgba(233,200,138,.45);border-radius:20px;
+  padding:3px 12px;margin-bottom:16px;
+}
+.hero p.lead{font-size:15px;color:#f0e2c8;max-width:46em;line-height:1.85}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.hero-actions a{
+  padding:9px 20px;border-radius:24px;font-size:14px;
+  border:1px solid rgba(251,230,180,.5);color:#fbe6b4;
+}
+.hero-actions a.primary{background:var(--gold);color:#2a1f16;border-color:var(--gold);font-weight:700}
+.hero-actions a:hover{text-decoration:none;background:rgba(251,230,180,.15)}
+.hero-actions a.primary:hover{background:var(--gold-2)}
+.hero-art{position:relative;display:flex;align-items:center;justify-content:center}
+.hero-art svg{width:100%;max-width:340px;height:auto}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(201,161,74,.22),transparent 55%);
+  pointer-events:none;
+}
+
+/* 左频道栏 */
+.side-left{position:sticky;top:calc(var(--announce-h) + var(--header-h) + 16px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.panel-h{
+  padding:11px 15px;border-bottom:1px solid var(--line);
+  font-size:13.5px;letter-spacing:.12em;color:var(--gold);
+  display:flex;align-items:center;gap:8px;font-weight:700;
+}
+.panel-h::before{content:"";width:3px;height:14px;background:var(--brand);border-radius:2px}
+.channel-list{list-style:none;margin:0;padding:8px}
+.channel-list li{margin:0}
+.channel-list a{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:7px 10px;border-radius:var(--radius-s);font-size:14px;color:var(--ink-2);
+}
+.channel-list a:hover,.channel-list a:focus-visible{background:#f4ecdd;color:var(--brand);text-decoration:none}
+.channel-list .cnt{font-size:11.5px;color:var(--ink-3);font-family:system-ui,sans-serif}
+
+/* 主内容 */
+.main-col{min-width:0}
+.section{margin-bottom:30px}
+.section-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.section-head h2{font-size:20px;letter-spacing:.02em;position:relative;padding-left:14px}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;width:5px;height:.95em;
+  background:linear-gradient(var(--brand),var(--gold));border-radius:2px;
+}
+.section-head .sub{font-size:13px;color:var(--ink-3)}
+.section-head .link{margin-left:auto;font-size:13px}
+
+/* 概览 */
+.overview{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;font-size:15px;color:var(--ink-2);
+}
+.overview strong{color:var(--brand)}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .18s ease,border-color .18s ease;
+}
+.card:hover{transform:translateY(-2px);border-color:var(--line-2)}
+.card img{width:100%;height:150px;object-fit:cover;background:#e8e0cf}
+.card-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:15.5px;color:var(--ink)}
+.card h3 a{color:inherit}
+.card h3 a:hover{color:var(--brand);text-decoration:none}
+.tag-row{display:flex;gap:6px;flex-wrap:wrap}
+.tag{
+  font-size:11.5px;padding:1px 8px;border-radius:10px;
+  background:#f3ebda;color:#7a5a1e;border:1px solid #e8dcc2;font-family:system-ui,sans-serif;
+}
+.tag.type{background:#f7e4de;color:var(--brand);border-color:#efd0c7}
+.card .desc{font-size:13.5px;color:var(--ink-3);line-height:1.7;margin:0}
+.card .meta{
+  margin-top:auto;display:flex;justify-content:space-between;align-items:center;
+  font-size:12px;color:var(--ink-3);font-family:system-ui,sans-serif;
+  border-top:1px dashed var(--line);padding-top:8px;
+}
+.hot{color:var(--brand);font-weight:700}
+
+/* 更新流 */
+.update-list{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.update-list li{
+  display:flex;gap:12px;align-items:flex-start;
+  padding:11px 16px;border-bottom:1px solid var(--line);margin:0;
+}
+.update-list li:last-child{border-bottom:0}
+.update-list li:hover{background:#faf5ea}
+.update-list .time{flex:0 0 62px;font-size:12px;color:var(--gold);font-family:system-ui,sans-serif;padding-top:3px}
+.update-list .name{font-weight:700;color:var(--ink);font-size:14.5px;margin-right:8px}
+.update-list .txt{font-size:13.5px;color:var(--ink-3)}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cat{
+  display:flex;flex-direction:column;gap:3px;
+  padding:12px 14px;border-radius:var(--radius);border:1px solid var(--line);
+  background:linear-gradient(160deg,#fff,#f8f2e6);
+  color:var(--ink-2);font-size:14.5px;font-weight:700;
+}
+.cat span{font-size:12px;color:var(--ink-3);font-weight:400;font-family:system-ui,sans-serif}
+.cat:hover{border-color:var(--gold);text-decoration:none;color:var(--brand)}
+
+/* 深度解析 */
+.article{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 26px;
+}
+.article h3{font-size:16.5px;margin:20px 0 8px;color:var(--brand);letter-spacing:.02em}
+.article h3:first-of-type{margin-top:0}
+.article p{font-size:15px;color:var(--ink-2);line-height:1.9}
+.article ul{font-size:14.5px;color:var(--ink-2)}
+.article li::marker{color:var(--gold)}
+.pull{
+  border-left:3px solid var(--gold);background:#faf5ea;
+  padding:10px 16px;font-size:14.5px;color:var(--ink-2);border-radius:0 var(--radius-s) var(--radius-s) 0;
+  margin:14px 0;
+}
+
+/* 指南步骤 */
+.steps{counter-reset:step;display:grid;gap:12px}
+.step{
+  counter-increment:step;position:relative;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 16px 14px 56px;
+}
+.step::before{
+  content:counter(step);
+  position:absolute;left:16px;top:14px;
+  width:26px;height:26px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:13px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;
+  font-family:system-ui,sans-serif;
+}
+.step h4{font-size:14.8px;margin-bottom:4px}
+.step p{font-size:13.8px;color:var(--ink-3);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:8px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:0 16px;overflow:hidden;
+}
+.faq details[open]{border-color:var(--line-2);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:12px 0;font-size:14.8px;font-weight:700;color:var(--ink);
+  list-style:none;display:flex;align-items:center;gap:10px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"问";font-size:11px;color:#fff;background:var(--gold);border-radius:4px;padding:1px 6px;flex:0 0 auto;font-family:system-ui,sans-serif}
+.faq summary::after{content:"+";margin-left:auto;color:var(--brand);font-size:18px;font-weight:400}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 0 14px;font-size:14px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:10px}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:12px 14px;
+}
+.comment .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--gold-2),var(--brand));
+  color:#fff;font-size:12px;font-family:system-ui,sans-serif;
+  display:flex;align-items:center;justify-content:center;
+}
+.comment .nick{font-size:13px;font-weight:700;color:var(--ink-2)}
+.comment .stars{margin-left:auto;font-size:11px;color:var(--gold);font-family:system-ui,sans-serif}
+.comment p{font-size:13.5px;color:var(--ink-3);margin:0;line-height:1.7}
+
+/* 资讯 */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:10px;align-items:center;
+}
+.news-item img{width:120px;height:84px;object-fit:cover;border-radius:var(--radius-s)}
+.news-item h3{font-size:15px;margin-bottom:3px}
+.news-item h3 a{color:var(--ink)}
+.news-item h3 a:hover{color:var(--brand);text-decoration:none}
+.news-item .date{font-size:12px;color:var(--gold);font-family:system-ui,sans-serif;margin-bottom:3px}
+.news-item p{font-size:13.3px;color:var(--ink-3);margin:0}
+
+/* 推荐 */
+.reco-list{display:flex;flex-wrap:wrap;gap:8px}
+.reco-list a{
+  font-size:13.5px;padding:5px 13px;border-radius:18px;
+  border:1px solid var(--line-2);background:#fff;color:var(--ink-2);
+}
+.reco-list a:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;background:#faf3e6}
+
+/* 榜单 */
+.rank-list{list-style:none;margin:0;padding:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank-list li{
+  display:flex;align-items:center;gap:12px;padding:10px 16px;margin:0;
+  border-bottom:1px solid var(--line);
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-no{
+  width:22px;height:22px;flex:0 0 auto;border-radius:5px;
+  background:#efe6d3;color:var(--ink-3);font-size:12px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;
+}
+.rank-list li:nth-child(1) .rank-no{background:var(--brand);color:#fff}
+.rank-list li:nth-child(2) .rank-no{background:var(--gold);color:#fff}
+.rank-list li:nth-child(3) .rank-no{background:var(--jade);color:#fff}
+.rank-name{font-size:14.5px;font-weight:700;color:var(--ink)}
+.rank-desc{font-size:12.5px;color:var(--ink-3)}
+.rank-score{margin-left:auto;font-size:13px;color:var(--brand);font-weight:700;font-family:system-ui,sans-serif}
+
+/* 右栏 */
+.side-right{position:sticky;top:calc(var(--announce-h) + var(--header-h) + 16px);display:grid;gap:18px}
+.side-right .panel{position:static}
+.side-note{padding:12px 15px;font-size:13px;color:var(--ink-3)}
+.side-note p{margin-bottom:.6em}
+.side-note p:last-child{margin-bottom:0}
+.timeline{list-style:none;margin:0;padding:12px 15px;position:relative}
+.timeline::before{content:"";position:absolute;left:22px;top:16px;bottom:16px;width:1px;background:var(--line-2)}
+.timeline li{position:relative;padding-left:20px;margin-bottom:12px}
+.timeline li:last-child{margin-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-1px;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--gold);border:2px solid #fff;box-shadow:0 0 0 1px var(--line-2)}
+.timeline .t-year{font-size:12px;color:var(--brand);font-weight:700;font-family:system-ui,sans-serif}
+.timeline .t-txt{font-size:13px;color:var(--ink-3)}
+
+/* 搜索反馈 */
+.search-feedback{
+  display:none;margin-bottom:16px;padding:10px 16px;border-radius:var(--radius);
+  background:#fdf3e6;border:1px solid #efd9b8;font-size:13.5px;color:#7a5a1e;
+}
+.search-feedback.show{display:block}
+.search-feedback button{border:0;background:none;color:var(--brand);cursor:pointer;font-size:13px;text-decoration:underline;padding:0}
+
+/* 页尾 */
+.site-footer{
+  margin-top:36px;background:#241a12;color:#cdbfa8;font-size:13.5px;
+  border-top:3px solid var(--gold);
+}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:32px 18px 20px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:26px}
+.site-footer h4{font-size:14px;color:#f0dfbc;margin-bottom:10px;letter-spacing:.06em}
+.site-footer a{color:#cdbfa8}
+.site-footer a:hover{color:#fbe6b4}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:5px;font-size:13px}
+.footer-brand{display:flex;align-items:center;gap:9px;margin-bottom:10px}
+.footer-brand svg{width:28px;height:28px}
+.footer-brand strong{color:#f0dfbc;font-size:16px;letter-spacing:.04em}
+.site-footer .about{font-size:12.8px;line-height:1.8;color:#a8997f;max-width:34em}
+.footer-bottom{
+  border-top:1px solid rgba(205,191,168,.18);
+  max-width:var(--maxw);margin:0 auto;padding:14px 18px 26px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+  font-size:12px;color:#8f816b;
+}
+
+@media (max-width:1080px){
+  .layout{grid-template-columns:190px minmax(0,1fr);gap:20px}
+  .side-right{grid-column:1/-1;position:static;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-art{display:none}
+}
+@media (max-width:820px){
+  .layout{grid-template-columns:1fr}
+  .side-left{position:static}
+  .channel-list{display:flex;flex-wrap:wrap;gap:4px}
+  .channel-list li{flex:1 1 auto}
+  .channel-list a{justify-content:center}
+  .channel-list .cnt{display:none}
+  .main-nav{display:none}
+  .main-nav.open{display:flex;position:absolute;top:var(--header-h);left:0;right:0;background:var(--paper-2);border-bottom:1px solid var(--line);padding:10px 18px;z-index:50}
+  .menu-toggle{display:inline-flex}
+  .search-box input{width:96px}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  body{font-size:15px}
+  .hero-inner{padding:24px 18px}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{width:100%;height:150px}
+  .article{padding:18px 16px}
+  .footer-inner{grid-template-columns:1fr}
+  .header-tools .btn-ghost{display:none}
+  .search-box input{width:78px}
+  .announce .more{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="announce">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span>本周新增 <b>12 份</b>殿试探花档案，含福建、江西两省乡试榜单一甲名录</span>
+    <a class="more" href="#updates">查看更新流 →</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="探花一品全国首页">
+      <svg viewBox="0 0 40 40" role="img" aria-label="探花一品全国标志图形">
+        <circle cx="20" cy="20" r="18.5" fill="none" stroke="#a87b2a" stroke-width="1.4"/>
+        <circle cx="20" cy="20" r="14" fill="#8c2f1e"/>
+        <path d="M20 9.5c2.6 2.4 3.9 5.1 3.9 8.2 0 3.2-1.3 6-3.9 8.4-2.6-2.4-3.9-5.2-3.9-8.4 0-3.1 1.3-5.8 3.9-8.2z" fill="#f2d48a"/>
+        <path d="M13 27.5c2.3-1.2 4.6-1.8 7-1.8s4.7.6 7 1.8" fill="none" stroke="#f2d48a" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">探花<span>一品</span>全国</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#featured">探花名录</a>
+      <a href="#updates">最新更新</a>
+      <a href="#categories">分类入口</a>
+      <a href="#deepdive">深度解析</a>
+      <a href="#guide">查阅指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">同好评论</a>
+      <a href="#news">相关资讯</a>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="检索探花条目" aria-label="检索探花档案条目">
+        <button type="button" id="searchBtn">查找</button>
+      </div>
+      <button class="btn-ghost" type="button" id="focusSearch">快速检索</button>
+      <button class="btn-ghost menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mainNav">栏目</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap" id="top">
+  <div class="layout">
+
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-inner">
+        <div>
+          <span class="kicker">殿试一甲 · 才艺探花 · 全国档案</span>
+          <h1 id="heroTitle">探花一品全国</h1>
+          <p class="lead">汇集历代殿试一甲第三名的人物名录、诗文存稿，以及各省才艺擂台的探花级选手档案。从唐代进士科到清代会试，从江南书院到西北考场，按省份、科次与才艺门类逐条可查，适合历史爱好者、科举文化研究者与古典文学读者比对阅读。</p>
+          <div class="hero-actions">
+            <a class="primary" href="#featured">浏览探花名录</a>
+            <a href="#deepdive">读类型差异解析</a>
+            <a href="#guide">首次查阅路径</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 320 240" role="img" aria-label="科举榜单与探花折枝插画">
+            <defs>
+              <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f2d48a" stop-opacity=".9"/>
+                <stop offset="1" stop-color="#c9a14a" stop-opacity=".35"/>
+              </linearGradient>
+            </defs>
+            <rect x="24" y="26" width="150" height="188" rx="4" fill="#fbf3e2" opacity=".94"/>
+            <rect x="36" y="42" width="126" height="4" rx="2" fill="#8c2f1e" opacity=".55"/>
+            <rect x="36" y="56" width="94" height="3" rx="1.5" fill="#a87b2a" opacity=".45"/>
+            <g fill="#6b6357" opacity=".55">
+              <rect x="36" y="74" width="112" height="3" rx="1.5"/>
+              <rect x="36" y="86" width="126" height="3" rx="1.5"/>
+              <rect x="36" y="98" width="86" height="3" rx="1.5"/>
+              <rect x="36" y="110" width="118" height="3" rx="1.5"/>
+              <rect x="36" y="122" width="72" height="3" rx="1.5"/>
+              <rect x="36" y="134" width="104" height="3" rx="1.5"/>
+              <rect x="36" y="146" width="92" height="3" rx="1.5"/>
+            </g>
+            <rect x="36" y="164" width="40" height="30" rx="3" fill="#8c2f1e" opacity=".85"/>
+            <text x="56" y="184" text-anchor="middle" font-size="15" fill="#fbe6b4" font-family="serif">探</text>
+            <rect x="84" y="164" width="40" height="30" rx="3" fill="#a87b2a" opacity=".8"/>
+            <text x="104" y="184" text-anchor="middle" font-size="15" fill="#fff8e8" font-family="serif">花</text>
+            <rect x="132" y="164" width="30" height="30" rx="3" fill="#2f6b5a" opacity=".7"/>
+            <text x="147" y="184" text-anchor="middle" font-size="13" fill="#eaf4ef" font-family="serif">榜</text>
+            <path d="M210 190c0-46 22-82 60-104" fill="none" stroke="url(#hg1)" stroke-width="3" stroke-linecap="round"/>
+            <g fill="#e8b7a0">
+              <circle cx="238" cy="112" r="7" opacity=".9"/>
+              <circle cx="262" cy="88" r="6" opacity=".8"/>
+              <circle cx="222" cy="140" r="5.5" opacity=".8"/>
+              <circle cx="280" cy="70" r="4.5" opacity=".7"/>
+            </g>
+            <g stroke="#c9a14a" stroke-width="1.6" fill="none" opacity=".8">
+              <path d="M238 112c-8-4-14-6-22-6"/>
+              <path d="M262 88c-6-6-10-10-16-14"/>
+              <path d="M222 140c-8-2-14-2-20 0"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <aside class="side-left" aria-label="频道索引">
+      <div class="panel">
+        <div class="panel-h">频道索引</div>
+        <ul class="channel-list">
+          <li><a href="#featured">殿试探花名录 <span class="cnt">86</span></a></li>
+          <li><a href="#featured">探花诗文存稿 <span class="cnt">214</span></a></li>
+          <li><a href="#categories">各省乡试榜单 <span class="cnt">31</span></a></li>
+          <li><a href="#categories">才艺擂台榜 <span class="cnt">48</span></a></li>
+          <li><a href="#deepdive">一甲三人比较 <span class="cnt">12</span></a></li>
+          <li><a href="#updates">科次更新流 <span class="cnt">日更</span></a></li>
+          <li><a href="#faq">科举制度问答 <span class="cnt">24</span></a></li>
+          <li><a href="#rank">人物热度榜 <span class="cnt">周更</span></a></li>
+          <li><a href="#news">档案解封资讯 <span class="cnt">16</span></a></li>
+          <li><a href="#guide">查阅路径指南 <span class="cnt">—</span></a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main class="main-col">
+
+      <section class="section" id="overview">
+        <div class="section-head">
+          <h2>探花一品全国领域概览</h2>
+          <span class="sub">殿试一甲、才艺擂台与地方榜单</span>
+        </div>
+        <div class="overview">
+          <p><strong>探花一品全国</strong>指的是围绕殿试一甲第三名展开的人物、诗文与地方科考记录的总和。它并不只是一份名次表：一甲三人的授职路径、籍贯分布、师承关系与后续仕途，构成理解明清科举生态的三条主线。</p>
+          <p>从内容方向看，可分四类。其一是<strong>殿试探花名录</strong>，按朝代与科次排列，记录姓名、籍贯、殿试年份与授翰林院编修等初始职衔。其二是<strong>探花诗文存稿</strong>，收录殿试策论残卷、馆课诗与地方志所载题咏，是判断文风与学识的直接材料。其三是<strong>各省乡试榜单</strong>，记录解元、亚元与经魁，可反推一甲人物的举人出身。其四是<strong>才艺擂台榜</strong>，把书法、琴艺、弈棋、辞赋等门类的"探花级"选手单列，与科举名次互为参照。</p>
+          <p>当前值得关注的具体条目包括：明万历二十六年探花顾起元的地方志题咏、清乾隆五十八年探花陈希祖的馆课诗稿、江西吉安府连续三科产出探花的家族记录，以及"江南书院才艺擂台"书法门类新收录的六位选手。这些条目都可在下方名录与分类入口中逐条打开。</p>
+        </div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="section-head">
+          <h2>精选探花条目</h2>
+          <span class="sub">按科次与才艺门类收录</span>
+          <a class="link" href="#categories">全部分类 →</a>
+        </div>
+        <div class="card-grid">
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/tanhua-gqy26/400/300" width="400" height="300" loading="lazy" alt="明万历二十六年探花顾起元档案封面">
+            <div class="card-body">
+              <h3><a href="#featured">顾起元·万历二十六年探花</a></h3>
+              <div class="tag-row"><span class="tag type">殿试一甲</span><span class="tag">应天府</span><span class="tag">馆课诗</span></div>
+              <p class="desc">南京人，一甲第三名授翰林院编修。存《遁园漫稿》题咏十二首，地方志中保留其登第后回乡讲学记录，是研究晚明江南士人网络的入口人物。</p>
+              <div class="meta"><span>热度 <span class="hot">9.4</span></span><span>诗文 12 篇</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/tanhua-cxz58/400/300" width="400" height="300" loading="lazy" alt="清乾隆五十八年探花陈希祖馆课诗稿封面">
+            <div class="card-body">
+              <h3><a href="#featured">陈希祖·乾隆五十八年探花</a></h3>
+              <div class="tag-row"><span class="tag type">殿试一甲</span><span class="tag">江西新城</span><span class="tag">书法</span></div>
+              <p class="desc">以馆阁体书法见长，殿试策论原卷存于省志。其馆课诗稿近年整理出四十余首，可对照同一科状元、榜眼的答题风格差异。</p>
+              <div class="meta"><span>热度 <span class="hot">9.1</span></span><span>诗文 43 篇</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/tanhua-ja3k/400/300" width="400" height="300" loading="lazy" alt="江西吉安府三科探花家族档案封面">
+            <div class="card-body">
+              <h3><a href="#featured">吉安府三科探花家族</a></h3>
+              <div class="tag-row"><span class="tag type">地方榜单</span><span class="tag">江西</span><span class="tag">家族科第</span></div>
+              <p class="desc">同一府连续三科产出一甲第三名的记录，附解元、亚元名单。可与该府书院讲学名录交叉比对，观察师承如何影响殿试表现。</p>
+              <div class="meta"><span>热度 <span class="hot">8.8</span></span><span>条目 3 科</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/tanhua-shufa7/400/300" width="400" height="300" loading="lazy" alt="江南书院才艺擂台书法门类榜单封面">
+            <div class="card-body">
+              <h3><a href="#featured">江南书院书法擂台探花位</a></h3>
+              <div class="tag-row"><span class="tag type">才艺擂台</span><span class="tag">书法</span><span class="tag">楷行草</span></div>
+              <p class="desc">按楷、行、草三体分评，本期探花位由一位临《九成宫》见长的选手获得。评审记录列出笔法、结体、章法三项分值与失分点。</p>
+              <div class="meta"><span>热度 <span class="hot">8.5</span></span><span>选手 6 位</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/tanhua-tang12/400/300" width="400" height="300" loading="lazy" alt="唐代进士科探花授职路径档案封面">
+            <div class="card-body">
+              <h3><a href="#featured">唐代进士科探花授职路径</a></h3>
+              <div class="tag-row"><span class="tag type">制度档案</span><span class="tag">唐代</span><span class="tag">曲江宴</span></div>
+              <p class="desc">唐代探花使由同榜进士中选年少者担任，负责曲江宴采花，与后世殿试第三名含义不同。本条梳理这一名称的语义演变节点。</p>
+              <div class="meta"><span>热度 <span class="hot">8.9</span></span><span>节点 7 个</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/tanhua-qin9/400/300" width="400" height="300" loading="lazy" alt="琴艺擂台探花位评审记录封面">
+            <div class="card-body">
+              <h3><a href="#featured">琴艺擂台探花位评审记录</a></h3>
+              <div class="tag-row"><span class="tag type">才艺擂台</span><span class="tag">琴艺</span><span class="tag">曲目评析</span></div>
+              <p class="desc">以《平沙落雁》《潇湘水云》两曲定名次，探花位选手在吟猱处理上获高分，但在节奏稳定性上失分。评审表逐项列出三位选手差距。</p>
+              <div class="meta"><span>热度 <span class="hot">8.2</span></span><span>选手 5 位</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/tanhua-hanlin4/400/300" width="400" height="300" loading="lazy" alt="翰林院编修散馆考核档案封面">
+            <div class="card-body">
+              <h3><a href="#featured">翰林院编修散馆考核档案</a></h3>
+              <div class="tag-row"><span class="tag type">制度档案</span><span class="tag">散馆</span><span class="tag">授职</span></div>
+              <p class="desc">一甲三人入翰林后需经散馆考试定去留。本条汇总清代十二科探花的散馆结果，标注留馆、改部、外放三类去向比例。</p>
+              <div class="meta"><span>热度 <span class="hot">8.6</span></span><span>科目 12</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://picsum.photos/seed/tanhua-fujian33/400/300" width="400" height="300" loading="lazy" alt="福建乡试解元与探花出身对照封面">
+            <div class="card-body">
+              <h3><a href="#featured">福建乡试解元与探花出身对照</a></h3>
+              <div class="tag-row"><span class="tag type">地方榜单</span><span class="tag">福建</span><span class="tag">解元</span></div>
+              <p class="desc">把福建历科解元名单与殿试一甲第三名交叉比对，标出重合者。可观察乡试名次与殿试名次之间的相关性有多弱。</p>
+              <div class="meta"><span>热度 <span class="hot">8.0</span></span><span>科目 9</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="section" id="updates">
+        <div class="section-head">
+          <h2>最新更新与动态</h2>
+          <span class="sub">档案解封、榜单刷新、评审记录</span>
+        </div>
+        <ul class="update-list">
+          <li><span class="time">今日</span><span><span class="name">顾起元馆课诗</span><span class="txt">新增第三首《秋日讲学》全文点校，附异体字对照。</span></span></li>
+          <li><span class="time">今日</span><span><span class="name">江南书院书法擂台</span><span class="txt">本期探花位选手笔法评分上调 0.4 分，评审记录已同步。</span></span></li>
+          <li><span class="time">昨日</span><span><span class="name">江西吉安府榜单</span><span class="txt">补入该府第七科乡试解元姓名，与探花名录完成关联。</span></span></li>
+          <li><span class="time">昨日</span><span><span class="name">陈希祖散馆记录</span><span class="txt">确认其散馆后留馆授编修，修正此前"改部"记载。</span></span></li>
+          <li><span class="time">12-01</span><span><span class="name">唐代探花使语义</span><span class="txt">新增《唐摭言》相关段落摘录，说明采花使与第三名的区别。</span></span></li>
+          <li><span class="time">12-01</span><span><span class="name">琴艺擂台</span><span class="txt">下一期曲目定为《流水》与《梅花三弄》，报名通道开放。</span></span></li>
+          <li><span class="time">11-30</span><span><span class="name">福建乡试对照表</span><span class="txt">新增第九科解元，重合者由 2 人增至 3 人。</span></span></li>
+          <li><span class="time">11-29</span><span><span class="name">翰林散馆档案</span><span class="txt">补入乾隆朝六科探花去向，留馆比例更新为 58%。</span></span></li>
+          <li><span class="time">11-28</span><span><span class="name">人物热度榜</span><span class="txt">周榜更新，顾起元连续三周居首，陈希祖升至第二。</span></span></li>
+          <li><span class="time">11-27</span><span><span class="name">辞赋擂台</span><span class="txt">新增律赋门类，首期收录八篇选手作品并公开点评。</span></span></li>
+        </ul>
+      </section>
+
+      <section class="section" id="categories">
+        <div class="section-head">
+          <h2>分类入口</h2>
+          <span class="sub">按科次、地域与才艺门类筛选取向</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="#featured">殿试一甲名录<span>按朝代与科次排列</span></a>
+          <a class="cat" href="#featured">探花诗文存稿<span>策论、馆课诗、题咏</span></a>
+          <a class="cat" href="#featured">各省乡试榜单<span>解元、亚元、经魁</span></a>
+          <a class="cat" href="#featured">才艺擂台榜<span>书法、琴艺、弈棋、辞赋</span></a>
+          <a class="cat" href="#deepdive">一甲三人比较<span>状元、榜眼、探花差异</span></a>
+          <a class="cat" href="#deepdive">散馆与授职<span>留馆、改部、外放</span></a>
+          <a class="cat" href="#rank">人物热度榜<span>按查阅与讨论热度</span></a>
+          <a class="cat" href="#faq">制度问答<span>科次、称谓、评判</span></a>
+        </div>
+      </section>
+
+      <section class="section" id="deepdive">
+        <div class="section-head">
+          <h2>深度解析：一甲三人的差异在哪里</h2>
+          <span class="sub">名次之外的实际分野</span>
+        </div>
+        <div class="article">
+          <p>把状元、榜眼、探花放在一起看，最容易产生的误解是"名次即水平差距"。实际档案显示，三人在殿试中的分差往往极小，真正拉开距离的是后续散馆考核、师承资源与地方声望三条线。</p>
+
+          <h3>殿试名次与授职的关系</h3>
+          <p>明清两代一甲三人均直接授翰林院职，状元授修撰，榜眼与探花授编修。起点看似接近，但修撰在馆内序列中略高半级，参与实录纂修的机会更多。因此探花若想在仕途上追平，通常依赖两项条件：一是散馆考试名列前茅，二是获得座师或同乡京官的荐举。</p>
+          <div class="pull">判断一位探花的历史分量，先看散馆结果，再看其诗文是否被地方志收录，最后看是否有连续科第的家族支撑。三个条件同时满足者，实际影响力常超过同科状元。</div>
+
+          <h3>地域分布的具体差异</h3>
+          <p>从已整理的名录看，江浙与江西在探花位上占比明显偏高，原因不止于文教水平：</p>
+          <ul>
+            <li>江南书院密集，馆课训练与殿试策论题型高度接近，答题格式更规范。</li>
+            <li>江西部分府县形成家族科第传统，子弟自幼接触同一批经义范本。</li>
+            <li>北方省份探花多出自官学系统，诗文存稿较少，档案完整度相对偏低。</li>
+          </ul>
+          <p>这一差异直接影响查阅策略：研究江南人物可优先看诗文集与书院记录，研究北方人物则更依赖乡试榜单与地方志职官表。</p>
+
+          <h3>才艺擂台与科举名次的参照价值</h3>
+          <p>书法、琴艺等擂台把"探花位"作为第三名的代称，与科举名次形成有趣的平行结构。两者评判逻辑不同：科举重经义与策论的整体水准，擂台重单项技艺的分项打分。对照阅读时，可以把擂台评审表中的"笔法、结体、章法"三项，类比殿试策论的"破题、论述、书法"三层，观察同一时代对"第三名"的期待是否一致。</p>
+        </div>
+      </section>
+
+      <section class="section" id="guide">
+        <div class="section-head">
+          <h2>查阅指南：从哪一条开始看</h2>
+          <span class="sub">按目的选择入口</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h4>先确定你要找的是制度还是人物</h4>
+            <p>想弄清"探花"一词的来历，从唐代进士科授职路径条目入手；想找具体某位人物，直接进殿试一甲名录按朝代筛选。</p>
+          </div>
+          <div class="step">
+            <h4>用籍贯缩小范围</h4>
+            <p>名录支持按省份定位。已知人物籍贯时，先看该省乡试榜单，再回查殿试科次，命中率最高。</p>
+          </div>
+          <div class="step">
+            <h4>判断条目是否值得细读</h4>
+            <p>看三项：是否有诗文存稿、是否有散馆记录、是否被两种以上地方志收录。三项齐全的条目信息密度最高。</p>
+          </div>
+          <div class="step">
+            <h4>比较同类人物时对齐科次</h4>
+            <p>跨朝代比较容易失真。建议把同一朝代相邻三科的探花并列，观察师承与授职的连续变化。</p>
+          </div>
+          <div class="step">
+            <h4>才艺擂台单独阅读</h4>
+            <p>擂台榜单的评分维度与科举不同，不宜直接换算名次。把它当作同一时代审美取向的旁证更合适。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="section-head">
+          <h2>常见问答</h2>
+          <span class="sub">围绕科次、称谓与评判</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>探花一定是殿试第三名吗？</summary>
+            <div class="ans">不完全是。唐代"探花使"由同榜进士中选年少俊秀者担任，负责曲江宴采花，与名次无关。到南宋以后，"探花"逐渐固定为殿试一甲第三名的专称，明清沿袭不变。查阅时需先确认条目所属朝代。</div>
+          </details>
+          <details>
+            <summary>一甲三人散馆后去向差别大吗？</summary>
+            <div class="ans">差别不小。状元授修撰，榜眼与探花授编修，散馆考试后留馆比例整体偏高，但改部与外放者也不少。已整理的清代十二科中，探花留馆比例约五成八，其余多改任六部主事或外放知府。</div>
+          </details>
+          <details>
+            <summary>第一次接触科举档案，从哪个条目开始看比较好？</summary>
+            <div class="ans">建议从"顾起元·万历二十六年探花"入手。他的诗文存稿完整、地方志记载清晰、散馆记录可查，三项条件齐全，适合建立对一甲人物档案结构的基本印象。</div>
+          </details>
+          <details>
+            <summary>乡试解元和殿试探花之间有关系吗？</summary>
+            <div class="ans">相关性比想象中弱。福建历科对照显示，解元最终进入一甲第三名的重合者仅三人。乡试重经义熟练度，殿试重策论见识与书法，评判重心不同，名次波动明显。</div>
+          </details>
+          <details>
+            <summary>才艺擂台的"探花位"评分标准是什么？</summary>
+            <div class="ans">按门类分项打分。书法看笔法、结体、章法三项，琴艺看音准、吟猱、节奏。每项满分十分，总分第三名即探花位。评审表会公开失分点，便于对照同场其他选手。</div>
+          </details>
+          <details>
+            <summary>为什么江南和江西的探花数量偏多？</summary>
+            <div class="ans">主要有三个原因：书院密集使馆课训练贴近殿试题型；部分府县形成家族科第传统，经义范本代际传递；地方志编纂更完备，人物记录留存率更高。北方省份档案完整度相对偏低，数量差异部分来自留存而非全部来自实际产出。</div>
+          </details>
+        </div>
+      </section>
+
+      <section class="section" id="comments">
+        <div class="section-head">
+          <h2>同好评论</h2>
+          <span class="sub">围绕具体条目与类型的讨论</span>
+        </div>
+        <div class="comments">
+          <div class="comment"><div class="who"><span class="avatar">砚</span><span class="nick">砚池旧客</span><span class="stars">★★★★★</span></div><p>顾起元那几首馆课诗点校得细，异体字对照很实用，比直接看影印本省事。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">南</span><span class="nick">南屏晚读</span><span class="stars">★★★★☆</span></div><p>陈希祖的散馆记录修正得及时，之前一直以为他是改部，原来留馆了。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">赣</span><span class="nick">赣江书生</span><span class="stars">★★★★★</span></div><p>吉安府三科探花家族这条很有价值，把解元名单和师承对上了，能看出书院的影响。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">墨</span><span class="nick">墨缘斋主</span><span class="stars">★★★★☆</span></div><p>书法擂台的评分表挺透明，笔法、结体、章法三项分开打，比笼统排名有说服力。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">唐</span><span class="nick">唐风拾遗</span><span class="stars">★★★★★</span></div><p>唐代探花使那条讲清楚了，很多地方把采花使和第三名混为一谈，容易误导初学者。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">琴</span><span class="nick">琴隐小筑</span><span class="stars">★★★☆☆</span></div><p>琴艺擂台这期曲目偏难，《潇湘水云》的吟猱处理失分点写得可以再具体些。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">福</span><span class="nick">福宁布衣</span><span class="stars">★★★★☆</span></div><p>福建解元与探花对照表更新后重合者变三人，这个结论比拍脑袋说"解元必中一甲"靠谱。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">翰</span><span class="nick">翰林旧吏</span><span class="stars">★★★★★</span></div><p>散馆留馆比例五成八这个数字，和我查过的几份实录大致吻合，可信度不错。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">秋</span><span class="nick">秋灯琐忆</span><span class="stars">★★★★☆</span></div><p>深度解析里讲江南书院馆课贴近殿试题型，这点很关键，答题格式规范确实占便宜。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">北</span><span class="nick">北窗闲人</span><span class="stars">★★★☆☆</span></div><p>北方省份的条目确实少，希望能补一些山东、山西的乡试榜单，现在对照起来样本不够。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">辞</span><span class="nick">辞赋小生</span><span class="stars">★★★★☆</span></div><p>律赋门类刚上线就收了八篇，点评里对破题的分析有干货，期待后续扩容。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">弈</span><span class="nick">弈秋门下</span><span class="stars">★★★★☆</span></div><p>弈棋擂台还没开放，但看书法和琴艺的评审结构，估计也会分项打分，先关注着。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">金</span><span class="nick">金陵旧梦</span><span class="stars">★★★★★</span></div><p>把状元、榜眼、探花的授职差异讲清楚后，再看人物传记就不会误判仕途高低了。</p></div>
+          <div class="comment"><div class="who"><span class="avatar">竹</span><span class="nick">竹里馆客</span><span class="stars">★★★★☆</span></div><p>查阅指南第三步的判断标准好用，三项齐全再细读，能省不少时间。</p></div>
+        </div>
+      </section>
+
+      <section class="section" id="news">
+        <div class="section-head">
+          <h2>相关资讯</h2>
+          <span class="sub">档案、榜单与规则动态</span>
+        </div>
+        <ul class="news-list">
+          <li class="news-item">
+            <img src="https://picsum.photos/seed/tanhua-news01/600/400" width="600" height="400" loading="lazy" alt="万历二十六年探花诗文点校成果发布">
+            <div>
+              <div class="date">2026-12-02</div>
+              <h3><a href="#news">万历二十六年探花诗文点校成果发布</a></h3>
+              <p>顾起元馆课诗十二首完成全文点校，附异体字与避讳字对照，可直接与地方志记载互校。</p>
+            </div>
+          </li>
+          <li class="news-item">
+            <img src="https://picsum.photos/seed/tanhua-news02/600/400" width="600" height="400" loading="lazy" alt="江南书院书法擂台探花位评分调整">
+            <div>
+              <div class="date">2026-11-30</div>
+              <h3><a href="#news">江南书院书法擂台探花位评分调整</a></h3>
+              <p>笔法项权重上调后，本期探花位选手总分变化 0.4 分，评审表同步公开失分点明细。</p>
+            </div>
+          </li>
+          <li class="news-item">
+            <img src="https://picsum.photos/seed/tanhua-news03/600/400" width="600" height="400" loading="lazy" alt="江西吉安府乡试榜单补录完成">
+            <div>
+              <div class="date">2026-11-28</div>
+              <h3><a href="#news">江西吉安府乡试榜单补录完成</a></h3>
+              <p>第七科解元姓名确认，与殿试探花名录完成关联，该府家族科第记录增至九科。</p>
+            </div>
+          </li>
+          <li class="news-item">
+            <img src="https://picsum.photos/seed/tanhua-news04/600/400" width="600" height="400" loading="lazy" alt="翰林散馆档案乾隆朝六科去向更新">
+            <div>
+              <div class="date">2026-11-26</div>
+              <h3><a href="#news">翰林散馆档案乾隆朝六科去向更新</a></h3>
+              <p>补入六科探花散馆结果，留馆比例调整为五成八，改部与外放去向逐人标注。</p>
+            </div>
+          </li>
+          <li class="news-item">
+            <img src="https://picsum.photos/seed/tanhua-news05/600/400" width="600" height="400" loading="lazy" alt="辞赋擂台新增律赋门类首期点评">
+            <div>
+              <div class="date">2026-11-24</div>
+              <h3><a href="#news">辞赋擂台新增律赋门类首期点评</a></h3>
+              <p>八篇选手作品公开，评审重点放在破题与对仗，探花位由一篇《秋声赋》拟作获得。</p>
+            </div>
+          </li>
+          <li class="news-item">
+            <img src="https://picsum.photos/seed/tanhua-news06/600/400" width="600" height="400" loading="lazy" alt="唐代探花使文献摘录新增唐摭言段落">
+            <div>
+              <div class="date">2026-11-21</div>
+              <h3><a href="#news">唐代探花使文献摘录新增《唐摭言》段落</a></h3>
+              <p>补充采花使任职条件的原始记载，为"探花"称谓的语义演变提供更早的时间锚点。</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" id="rank">
+        <div class="section-head">
+          <h2>人物热度榜</h2>
+          <span class="sub">按查阅与讨论频次排序</span>
+        </div>
+        <ol class="rank-list">
+          <li><span class="rank-no">1</span><span><span class="rank-name">顾起元</span><br><span class="rank-desc">万历二十六年探花 · 应天府</span></span><span class="rank-score">9.4</span></li>
+          <li><span class="rank-no">2</span><span><span class="rank-name">陈希祖</span><br><span class="rank-desc">乾隆五十八年探花 · 江西新城</span></span><span class="rank-score">9.1</span></li>
+          <li><span class="rank-no">3</span><span><span class="rank-name">吉安府三科探花</span><br><span class="rank-desc">家族科第记录 · 江西</span></span><span class="rank-score">8.8</span></li>
+          <li><span class="rank-no">4</span><span><span class="rank-name">唐代探花使</span><br><span class="rank-desc">制度档案 · 曲江宴</span></span><span class="rank-score">8.9</span></li>
+          <li><span class="rank-no">5</span><span><span class="rank-name">翰林散馆考核</span><br><span class="rank-desc">制度档案 · 清代十二科</span></span><span class="rank-score">8.6</span></li>
+          <li><span class="rank-no">6</span><span><span class="rank-name">江南书院书法擂台</span><br><span class="rank-desc">才艺擂台 · 楷行草三体</span></span><span class="rank-score">8.5</span></li>
+        </ol>
+      </section>
+
+      <section class="section" id="related">
+        <div class="section-head">
+          <h2>相关推荐</h2>
+          <span class="sub">延伸阅读方向</span>
+        </div>
+        <div class="reco-list">
+          <a href="#featured">殿试策论答题格式</a>
+          <a href="#featured">馆课诗与试帖诗区别</a>
+          <a href="#featured">清代翰林院职官表</a>
+          <a href="#featured">曲江宴与琼林宴</a>
+          <a href="#featured">乡试经魁释义</a>
+          <a href="#featured">书法擂台评审维度</a>
+          <a href="#featured">地方志职官志查阅法</a>
+          <a href="#featured">家族科第与书院师承</a>
+        </div>
+      </section>
+
+    </main>
+
+    <aside class="side-right" aria-label="辅助信息">
+      <div class="panel">
+        <div class="panel-h">探花称谓演变</div>
+        <ul class="timeline">
+          <li><span class="t-year">唐</span><div class="t-txt">探花使由同榜进士年少者担任，负责曲江宴采花。</div></li>
+          <li><span class="t-year">北宋</span><div class="t-txt">称谓开始与名次挂钩，但仍未完全固定。</div></li>
+          <li><span class="t-year">南宋</span><div class="t-txt">殿试一甲第三名专称"探花"基本确立。</div></li>
+          <li><span class="t-year">明清</span><div class="t-txt">沿袭不变，授翰林院编修，散馆后定去向。</div></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="panel-h">本期擂台进度</div>
+        <div class="side-note">
+          <p>书法门类：评审已完成，探花位已定，评审表公开。</p>
+          <p>琴艺门类：曲目公布，报名中，下期开评。</p>
+          <p>辞赋门类：首期八篇作品已点评，律赋门类持续收录。</p>
+          <p>弈棋门类：筹备中，评分维度待公布。</p>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-h">档案说明</div>
+        <div class="side-note">
+          <p>名录以正史与地方志记载为准，诗文存稿标注来源文献。</p>
+          <p>才艺擂台评分由评审公开记录，与科举名次不直接换算。</p>
+          <p>热度数值反映查阅与讨论频次，仅供排序参考。</p>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand">
+        <svg viewBox="0 0 40 40" role="img" aria-label="探花一品全国标志图形">
+          <circle cx="20" cy="20" r="18.5" fill="none" stroke="#c9a14a" stroke-width="1.4"/>
+          <circle cx="20" cy="20" r="14" fill="#8c2f1e"/>
+          <path d="M20 9.5c2.6 2.4 3.9 5.1 3.9 8.2 0 3.2-1.3 6-3.9 8.4-2.6-2.4-3.9-5.2-3.9-8.4 0-3.1 1.3-5.8 3.9-8.2z" fill="#f2d48a"/>
+          <path d="M13 27.5c2.3-1.2 4.6-1.8 7-1.8s4.7.6 7 1.8" fill="none" stroke="#f2d48a" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <strong>探花一品全国</strong>
+      </div>
+      <p class="about">围绕殿试一甲第三名与才艺擂台探花位建立的人物、诗文与地方科考档案库。按朝代、省份、科次与才艺门类逐条整理，供历史爱好者与科举文化研究者查阅比对。</p>
+    </div>
+    <div>
+      <h4>档案频道</h4>
+      <ul>
+        <li><a href="#featured">殿试探花名录</a></li>
+        <li><a href="#featured">探花诗文存稿</a></li>
+        <li><a href="#categories">各省乡试榜单</a></li>
+        <li><a href="#categories">才艺擂台榜</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>阅读栏目</h4>
+      <ul>
+        <li><a href="#overview">领域概览</a></li>
+        <li><a href="#deepdive">一甲三人比较</a></li>
+        <li><a href="#guide">查阅指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>社区与更新</h4>
+      <ul>
+        <li><a href="#updates">最新更新流</a></li>
+        <li><a href="#comments">同好评论</a></li>
+        <li><a href="#news">相关资讯</a></li>
+        <li><a href="#rank">人物热度榜</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 探花一品全国 · 档案整理与社区内容</span>
+    <span>人物、诗文与榜单信息以正史、地方志及公开评审记录为准</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('searchInput');
+  var btn = document.getElementById('searchBtn');
+  var focusBtn = document.getElementById('focusSearch');
+  var feedback = document.getElementById('searchFeedback');
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+
+  if (menuToggle && mainNav){
+    menuToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 820){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  if (focusBtn && input){
+    focusBtn.addEventListener('click', function(){
+      input.focus();
+      input.select();
+    });
+  }
+
+  function clearMarks(){
+    document.querySelectorAll('.search-hit').forEach(function(el){
+      el.classList.remove('search-hit');
+      el.style.outline = '';
+      el.style.outlineOffset = '';
+    });
+  }
+
+  function doSearch(){
+    var q = (input.value || '').trim();
+    clearMarks();
+    if (!q){
+      feedback.classList.remove('show');
+      feedback.innerHTML = '';
+      return;
+    }
+    var scope = document.querySelector('.main-col');
+    if (!scope) return;
+    var nodes = scope.querySelectorAll('h3, h2, .update-list .name, .rank-name, .reco-list a, .cat, summary, .comment p');
+    var hits = [];
+    nodes.forEach(function(node){
+      if (node.textContent.indexOf(q) !== -1){
+        hits.push(node);
+      }
+    });
+    feedback.classList.add('show');
+    if (hits.length === 0){
+      feedback.innerHTML = '未找到与“' + escapeHtml(q) + '”匹配的条目。<button type="button" id="resetSearch">清除检索</button>';
+    } else {
+      hits.slice(0, 40).forEach(function(node){
+        var target = node.closest('.card, li, .comment, details, .cat, .step') || node;
+        target.classList.add('search-hit');
+        target.style.outline = '2px solid #c9a14a';
+        target.style.outlineOffset = '2px';
+      });
+      feedback.innerHTML = '找到 ' + hits.length + ' 条与“' + escapeHtml(q) + '”相关的内容，已用金色描边标出前 ' + Math.min(hits.length,40) + ' 处。<button type="button" id="resetSearch">清除检索</button>';
+      var first = hits[0].closest('.card, li, .comment, details, .cat, .step') || hits[0];
+      if (first && first.scrollIntoView){
+        first.scrollIntoView({behavior:'smooth', block:'center'});
+      }
+    }
+    var reset = document.getElementById('resetSearch');
+    if (reset){
+      reset.addEventListener('click', function(){
+        input.value = '';
+        clearMarks();
+        feedback.classList.remove('show');
+        feedback.innerHTML = '';
+      });
+    }
+  }
+
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  if (btn) btn.addEventListener('click', doSearch);
+  if (input){
+    input.addEventListener('keydown', function(e){
+      if (e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    input.addEventListener('search', function(){
+      if (!input.value){ clearMarks(); feedback.classList.remove('show'); feedback.innerHTML=''; }
+    });
+  }
+})();
+</script>
+</body>
+                </html>
